@@ -1,13 +1,13 @@
 {
  "meta": {
-  "updated_at": "2026-12-27T05:28+00:00",
+  "updated_at": "2026-12-27T17:10+00:00",
   "note": "数据由 GitHub Actions 每日自动抓取更新；每校数据仅来自该校官网就业信息网/官方就业平台；抓取失败的学校保留上次数据。",
   "school_count": 12,
-  "jobfair_count": 30,
+  "jobfair_count": 33,
   "schools_status": {
    "广西大学": {
     "status": "已查-有未来场次",
-    "note": "本次抓取 3 条，累计 3 条"
+    "note": "本次实时未解析到，历史保留 3 条（官网未同步/跨平台场次）"
    },
    "广西科技大学": {
     "status": "保留上次数据",
@@ -23,7 +23,7 @@
    },
    "南宁师范大学": {
     "status": "已查-有未来场次",
-    "note": "本次实时未解析到，历史保留 2 条（官网未同步/跨平台场次）"
+    "note": "本次抓取 2 条，累计 2 条"
    },
    "桂林理工大学": {
     "status": "已查-暂无未来场次",
@@ -31,7 +31,7 @@
    },
    "广西民族大学": {
     "status": "已查-有未来场次",
-    "note": "本次实时未解析到，历史保留 7 条（官网未同步/跨平台场次）"
+    "note": "本次抓取 5 条，累计 10 条"
    },
    "广西财经学院": {
     "status": "保留上次数据",
@@ -47,7 +47,7 @@
    },
    "广西工业学院": {
     "status": "已查-有未来场次",
-    "note": "本次抓取 2 条，累计 2 条"
+    "note": "本次实时未解析到，历史保留 2 条（官网未同步/跨平台场次）"
    },
    "桂林航天工业学院": {
     "status": "已查-有未来场次",
@@ -256,7 +256,7 @@
    "date": "待确认",
    "date_end": null,
    "mode": "",
-   "location": "育才校区",
+   "location": "（一）时间： 202 6 年 12 月 25 日（ 星期五 ） 14：0 0-1 7 ： 0 0 （",
    "url": "https://gxnu.bysjy.com.cn/detail/jobfair?id=33225",
    "note": ""
   },
@@ -267,7 +267,7 @@
    "date": "待确认",
    "date_end": null,
    "mode": "",
-   "location": "育才校区",
+   "location": "广西师范大学育才校区职业技术师范学院（广西桂林市七星区育才路 15号） 3. 组织单位 ： 主办单位",
    "url": "https://gxnu.bysjy.com.cn/detail/jobfair?id=33224",
    "note": ""
   },
@@ -285,12 +285,23 @@
   {
    "school": "广西民族大学",
    "city": "南宁",
-   "name": "广西民族大学民族学与社会学学院、马克思主义学院、政治与公共管理学院2027届毕业生综合类专场招聘会",
+   "name": "筑梦广西  职引未来——2026年广西服务高校毕业生等青年群体专场招聘会暨广西民族大学2027届毕业生冬季双选会",
    "date": "待确认",
    "date_end": null,
    "mode": "",
    "location": "号大学生活动中心",
-   "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=31567",
+   "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=32365",
+   "note": ""
+  },
+  {
+   "school": "广西民族大学",
+   "city": "南宁",
+   "name": "广西民族大学武鸣校区2027届毕业生联合招聘会",
+   "date": "待确认",
+   "date_end": null,
+   "mode": "",
+   "location": "广西民族大学武鸣校区南广场 （三）规模： 预设展位40个，预计参加学生1500人 （四）费用： 招聘",
+   "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=33235",
    "note": ""
   },
   {
@@ -300,19 +311,19 @@
    "date": "待确认",
    "date_end": null,
    "mode": "",
-   "location": "",
+   "location": "广西民族大学相思湖校区（东校区）灯光球场 三、规模： 预设展位 6 0个，预计参加学生 1700 人",
    "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=32268",
    "note": ""
   },
   {
    "school": "广西民族大学",
    "city": "南宁",
-   "name": "广西2027届师范类毕业生就业双选会（桂林专场）暨教育部直属师范大学2027届广西籍公费师范毕业生就业双选会",
+   "name": "广西民族大学化学化工学院、海洋与生物技术学院、教育科学学院2027届毕业生专场招聘会暨2026年贵港市覃塘区向海经济重点产业链人才专场招聘会",
    "date": "待确认",
    "date_end": null,
    "mode": "",
-   "location": "",
-   "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=32014",
+   "location": "号广西民族大学思源湖校区",
+   "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=33174",
    "note": ""
   },
   {
@@ -324,6 +335,28 @@
    "mode": "",
    "location": "",
    "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=32198",
+   "note": ""
+  },
+  {
+   "school": "广西民族大学",
+   "city": "南宁",
+   "name": "广西民族大学民族学与社会学学院、马克思主义学院、政治与公共管理学院2027届毕业生综合类专场招聘会",
+   "date": "待确认",
+   "date_end": null,
+   "mode": "",
+   "location": "号大学生活动中心",
+   "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=31567",
+   "note": ""
+  },
+  {
+   "school": "广西民族大学",
+   "city": "南宁",
+   "name": "广西2027届师范类毕业生就业双选会（桂林专场）暨教育部直属师范大学2027届广西籍公费师范毕业生就业双选会",
+   "date": "待确认",
+   "date_end": null,
+   "mode": "",
+   "location": "",
+   "url": "https://jyb.gxmzu.edu.cn/detail/jobfair?id=32014",
    "note": ""
   },
   {
